@@ -3,7 +3,7 @@
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
-import { forwardWheelToElementScroll, skills } from "./Home.utils"
+import { forwardWheelToElementScroll, portfolioUpdatedAt, skills } from "./Home.utils"
 import { Timeline } from "@/components/Timeline/timeline"
 import { CardProject } from "@/components/CardProject/cardProject"
 import {
@@ -81,6 +81,14 @@ export default function HomePage() {
                         </h1>
                         <p className="text-xl lg:text-2xl text-primary font-mono">
                             {t("apresentação.profissão")}
+                        </p>
+                        <p className="text-xs text-muted-foreground">
+                            {t("apresentação.ultimaAtualizacao")}{" "}
+                            <time dateTime={portfolioUpdatedAt}>
+                                {new Intl.DateTimeFormat(locale, { timeZone: "UTC" }).format(
+                                    new Date(portfolioUpdatedAt)
+                                )}
+                            </time>
                         </p>
                     </div>
 

@@ -14,6 +14,7 @@
         "emailTooltip": "Envie-me um Email"
     },
     "apresentação": {
+        "ultimaAtualizacao": "Última atualização:",
         "titulo": "Sobre mim",
         "profissão": "Desenvolvedor Full Stack",
         "descrição": {
@@ -47,6 +48,9 @@
         },
         "archbase": {
             "descricao": "O Archbase é uma CLI open-source em Go que torna padrões de código e regras de arquitetura explícitos, reutilizáveis e compreensíveis por desenvolvedores e agentes de IA. A ferramenta permite definir padrões, regras e escopos locais, distribuí-los por registries e expor o contexto arquitetural via MCP, ajudando equipes e agentes a produzir código consistente com as convenções de cada projeto."
+        },
+        "easyRifas": {
+            "descricao": "O Easy-Rifas é uma plataforma em desenvolvimento para criação e gestão de rifas online. Permite criar e publicar campanhas, compartilhar links públicos e acompanhar números, compradores, métricas e sorteios. O frontend utiliza React e TypeScript, integrado a uma API em ASP.NET Core com MySQL, que centraliza autenticação, regras de negócio e persistência dos dados."
         },
         "bifrost": {
             "descricao": "O Bifrost é uma plataforma voltada à criação, divulgação, apoio e financiamento de projetos. A solução conecta pessoas, criadores e empresas por meio de participação aberta, doações, parcerias e patrocínios, reunindo em um único ecossistema a descoberta de iniciativas e diferentes formas de colaboração."

@@ -14,6 +14,7 @@
         "emailTooltip": "Send me an Email"
     },
     "apresentação": {
+        "ultimaAtualizacao": "Last updated:",
         "titulo": "About me",
         "profissão": "Full Stack Developer",
         "descrição": {
@@ -47,6 +48,9 @@
         },
         "archbase": {
             "descricao": "Archbase is an open-source CLI written in Go that makes code patterns and architecture rules explicit, reusable, and understandable by developers and AI agents. It enables teams to define patterns, rules, and local scopes, distribute them through registries, and expose architectural context via MCP, helping both people and agents produce code that follows each project's conventions."
+        },
+        "easyRifas": {
+            "descricao": "Easy-Rifas is a platform in development for creating and managing online raffles. It lets users create and publish campaigns, share public links, and track numbers, buyers, metrics, and draws. The React and TypeScript frontend connects to an ASP.NET Core API with MySQL, which centralizes authentication, business rules, and data persistence."
         },
         "bifrost": {
             "descricao": "Bifrost is a platform focused on creating, showcasing, supporting, and funding projects. The solution connects people, creators, and companies through open participation, donations, partnerships, and sponsorships, bringing project discovery and different forms of collaboration into a single ecosystem."

@@ -5,6 +5,8 @@ import type { WheelEvent } from "react"
 
 type TFunction = ReturnType<typeof useTranslations>
 
+export const portfolioUpdatedAt = "2026-12-27"
+
 export const skills = [
     "React",
     "TypeScript",
@@ -152,6 +154,22 @@ export const getProjects = (t: TFunction): CardProjectProps[] => [
             "YAML",
             "Open Source",
         ],
+    },
+    {
+        title: "Easy-Rifas",
+        description: t("projetos.easyRifas.descricao"),
+        image: "easy-rifas-card.png",
+        link: {
+            url: null,
+            github: null,
+            outro: null,
+        },
+        technologies: [
+            "React", "TypeScript", "Vite", "Material UI", "TanStack Query",
+            "React Hook Form", "Zod", ".NET 10", "ASP.NET Core", "MySQL",
+            "PetaPoco", "Cloudinary",
+        ],
+        status: "emDesenvolvimento",
     },
     {
         title: "Bifrost",
